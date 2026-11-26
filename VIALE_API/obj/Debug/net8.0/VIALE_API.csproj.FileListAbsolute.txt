@@ -71,3 +71,4 @@ C:\Users\Administrator\Documents\Projects Steven 2026\VIALE_API\VIALE_API\obj\De
 C:\Users\Administrator\Documents\Projects Steven 2026\VIALE_API\VIALE_API\obj\Debug\net8.0\VIALE_API.pdb
 C:\Users\Administrator\Documents\Projects Steven 2026\VIALE_API\VIALE_API\obj\Debug\net8.0\VIALE_API.genruntimeconfig.cache
 C:\Users\Administrator\Documents\Projects Steven 2026\VIALE_API\VIALE_API\obj\Debug\net8.0\ref\VIALE_API.dll
+C:\Users\Administrator\Documents\Projects Steven 2026\VIALE_API\VIALE_API\obj\Debug\net8.0\VIALE_API.sourcelink.json
