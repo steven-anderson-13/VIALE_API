@@ -383,7 +383,6 @@ namespace VIALE_API.Repositories
 
 
                 var proveedor = ObtenerProveedorPorRuc(company, request.LicTradNum);
-
                 string cardCode = proveedor.CardCode;
                 string cardName = proveedor.CardName;
 
@@ -465,14 +464,6 @@ namespace VIALE_API.Repositories
                     if (!string.IsNullOrWhiteSpace(item.OcrCode5))
                         factura.Lines.CostingCode5 = item.OcrCode5;
 
-                    // Unidad de medida
-                    //if (!string.IsNullOrWhiteSpace(item.UomCode) && !esServicio)
-                    //{
-                    //    factura.Lines.UoMEntry = ObtenerUomEntry(company, item.UomCode);
-                    //}
-
-
-                    //factura.Lines.UserFields.Fields.Item("U_BPP_OPER").Value = "A";
                     factura.Lines.UserFields.Fields.Item("U_tipoOpT12").Value = "99";
 
                     string CUENTA_DESTINO= ObtenerCuentaDestino(company, item.AcctCode);
