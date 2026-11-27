@@ -434,30 +434,9 @@ namespace VIALE_API.Repositories
 
                     factura.Lines.SetCurrentLine(i);
 
-                    if (esServicio)
-                    {
                         factura.Lines.AccountCode = item.AcctCode;
                         factura.Lines.ItemDescription = item.Dscription ?? "";
                         factura.Lines.LineTotal = Convert.ToDouble(item.Price);
-                    }
-                    else
-                    {
-                        factura.Lines.ItemCode = item.ItemCode;
-
-                        if (!string.IsNullOrWhiteSpace(item.Dscription))
-                            factura.Lines.ItemDescription = item.Dscription;
-
-                        if (!string.IsNullOrWhiteSpace(item.WhsCode))
-                            factura.Lines.WarehouseCode = item.WhsCode;
-
-                        factura.Lines.Quantity = Convert.ToDouble(item.Quantity);
-                        factura.Lines.Price = Convert.ToDouble(item.Price);
-                        factura.Lines.DiscountPercent = Convert.ToDouble(item.DiscPrcnt);
-                    }
-
-                    //factura.Lines.Quantity = Convert.ToDouble(item.Quantity);
-                    //factura.Lines.Price = Convert.ToDouble(item.Price);
-                    //factura.Lines.DiscountPercent = Convert.ToDouble(item.DiscPrcnt);
 
                     if (!string.IsNullOrWhiteSpace(item.Currency))
                         factura.Lines.Currency = item.Currency;
@@ -465,21 +444,12 @@ namespace VIALE_API.Repositories
                     if (!string.IsNullOrWhiteSpace(item.TaxCode))
                     {
                         factura.Lines.TaxCode = item.TaxCode;
-                        string CodImpuesto = item.TaxCode;
 
                         if (CodImpuesto.Equals("IEX"))
                         {
                             factura.Lines.UserFields.Fields.Item("U_BPP_OPER").Value = "I";
                         }
-                        else
-                        {
-                            factura.Lines.UserFields.Fields.Item("U_BPP_OPER").Value = "A";
-                        }
 
-                    }
-                        
-
-                    // Centros de costo
                     if (!string.IsNullOrWhiteSpace(item.OcrCode))
                         factura.Lines.CostingCode = item.OcrCode;
 
