@@ -13,7 +13,6 @@ namespace VIALE_API.Repositories
         {
             _configuration = configuration;   
         }
-
         public Task<List<FacturaProveedor>> ObtenerFacturasAsync()
         {
             var facturas = new List<FacturaProveedor>();

@@ -17,31 +17,6 @@ namespace VIALE_API.Controllers
             _facturasService = facturasService;
         }
 
-        //[HttpGet]
-        //public async Task<IActionResult> ObtenerFacturas()
-        //{
-        //    try
-        //    {
-        //        var facturas = await _facturasService.ObtenerFacturasAsync();
-
-        //        return Ok(new
-        //        {
-        //            Success = true,
-        //            Total = facturas.Count,
-        //            Data = facturas
-        //        });
-        //    }
-        //    catch (Exception ex)
-        //    {
-        //        return StatusCode(500, new
-        //        {
-        //            Success = false,
-        //            Mensaje = "Error al consultar las facturas.",
-        //            Detalle = ex.Message
-        //        });
-        //    }
-        //}
-
         [HttpGet("NumeroComprobante")]
         public async Task<IActionResult> ObtenerFacturasPorReferencia([FromQuery] string referencia, string ruc)
         {
